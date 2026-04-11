@@ -1,0 +1,17 @@
+{
+    "streak": 1,
+    "last_date": "2026-04-11",
+    "schedule": {},
+    "history": [
+        {
+            "date": "2026-04-11",
+            "topic": "codin",
+            "duration": 1,
+            "went_good": true
+        }
+    ],
+    "break_until": "",
+    "break_start": "",
+    "total_active_days": 1,
+    "total_break_days": 0
+}
